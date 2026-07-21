@@ -93,3 +93,13 @@
 3. **Log Sales**: Tap the pulsing mic to speak, or tap **Type Sale** to enter details manually.
 4. **Confirm & Calibrate**: Verify price, unit (*e.g., Bag vs. Derica*), payment method, and customer name.
 5. **Track & Report**: View real-time transactions in **Payments**, monitor debts in **Debts**, and email daily reports in **Reports**.
+
+
+---
+
+## Images of App
+![img.png](img.png) 
+![img_1.png](img_1.png) 
+![img_2.png](img_2.png) 
+![img_3.png](img_3.png) 
+![img_4.png](img_4.png) 
