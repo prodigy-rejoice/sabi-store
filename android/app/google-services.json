@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "11748922910",
+    "project_id": "faststock-4aeea",
+    "storage_bucket": "faststock-4aeea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11748922910:android:03335810b39dae2870000f",
+        "android_client_info": {
+          "package_name": "com.example.monnify_hackathon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAd-NP38D6MYkp345qbzKufgaESjae98E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
